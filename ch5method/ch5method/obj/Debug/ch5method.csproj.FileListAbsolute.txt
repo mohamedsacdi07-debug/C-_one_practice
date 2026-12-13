@@ -1,0 +1,11 @@
+C:\Users\hp\Desktop\ch5method\ch5method\bin\Debug\ch5method.exe.config
+C:\Users\hp\Desktop\ch5method\ch5method\bin\Debug\ch5method.exe
+C:\Users\hp\Desktop\ch5method\ch5method\bin\Debug\ch5method.pdb
+C:\Users\hp\Desktop\ch5method\ch5method\obj\Debug\ch5method.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\ch5method\ch5method\obj\Debug\ch5method.Properties.Resources.resources
+C:\Users\hp\Desktop\ch5method\ch5method\obj\Debug\ch5method.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\ch5method\ch5method\obj\Debug\ch5method.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\ch5method\ch5method\obj\Debug\ch5method.exe
+C:\Users\hp\Desktop\ch5method\ch5method\obj\Debug\ch5method.pdb
+C:\Users\hp\Desktop\ch5method\ch5method\obj\Debug\ch5method.exe.config
+C:\Users\hp\Desktop\ch5method\ch5method\obj\Debug\ch5method.Form1.resources
